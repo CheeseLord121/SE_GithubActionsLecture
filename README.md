@@ -6,4 +6,4 @@ Template Repo for the GitHub Actions lecture (Software Engineering)
 ## Build Status
 | Platform Specific |
 |-------------------|
-| ![Windows MSVC](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/CheeseLord121/6973262867b851e489a951c2b217447a/raw/windowns-badge.json)
+| ![Windows MSVC](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/CheeseLord121/6973262867b851e489a951c2b217447a/raw/windows-badge.json) ![Linux GCC](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/CheeseLord121/6973262867b851e489a951c2b217447a/raw/linux-badge.json) |
